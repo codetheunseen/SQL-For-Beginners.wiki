@@ -12,4 +12,4 @@ Here we are going to explore SQL from Beginner to Advance level.
 
 Also we will be adding SQL practice question bank within the Projects section.
 
-Like, Share & Subscribe only if you liked the content.
+Like, Share & Subscribe Youtube channel only if you liked the content.
